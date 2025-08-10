@@ -1,0 +1,40 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.search-input {
+  padding: 8px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.user-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.user-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.user-card h3 {
+  margin-bottom: 10px;
+  color: teal;
+}
+
+.user-card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
